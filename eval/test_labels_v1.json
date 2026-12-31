@@ -1,0 +1,207 @@
+{
+  "labeler": "Claude (blind: labeled before any model output was generated), disputed items decided by Ray",
+  "guideline": "scripts/prompt.ts category definitions and rules (classifier 1.5.0)",
+  "labels": {
+    "T01": {
+      "categories": []
+    },
+    "T02": {
+      "categories": [
+        5
+      ],
+      "note": "'Good luck trying to get a hold of someone' after the sale -> 5. 'cars are filthy / outside their own standards' is about the inventory in general, not a specific misrepresentation of the reviewer's car, so not 2. Borderline."
+    },
+    "T03": {
+      "categories": []
+    },
+    "T04": {
+      "categories": [],
+      "note": "warranty issue fixed by the dealership"
+    },
+    "T05": {
+      "categories": []
+    },
+    "T06": {
+      "categories": [],
+      "note": "'never going back to Bert's' is another dealership"
+    },
+    "T07": {
+      "categories": [
+        7
+      ],
+      "note": "no salesperson available on the lot, phone answered only by AI"
+    },
+    "T08": {
+      "categories": [],
+      "note": "'Trash cars': negative tone with no specific complaint"
+    },
+    "T09": {
+      "categories": []
+    },
+    "T10": {
+      "categories": []
+    },
+    "T11": {
+      "categories": []
+    },
+    "T12": {
+      "categories": []
+    },
+    "T13": {
+      "categories": []
+    },
+    "T14": {
+      "categories": [
+        2
+      ],
+      "note": "transmission failed under 3 months after purchase, 'I feel misled about the condition'. Not 5: dealer responded and offered to pay half."
+    },
+    "T15": {
+      "categories": []
+    },
+    "T16": {
+      "categories": []
+    },
+    "T17": {
+      "categories": []
+    },
+    "T18": {
+      "categories": [],
+      "note": "6 hours at the dealer is a minor gripe in a positive review"
+    },
+    "T19": {
+      "categories": []
+    },
+    "T20": {
+      "categories": [
+        7
+      ],
+      "note": "4-star. Called and messaged multiple times for an appointment, never followed up -> 7? 'astronomical quote ... suspicious' is speculation/high price, not 1.",
+      "decision": "Ray: label 7"
+    },
+    "T21": {
+      "categories": [
+        7
+      ],
+      "note": "waited an hour, ignored by 20 mechanics while not busy"
+    },
+    "T22": {
+      "categories": []
+    },
+    "T23": {
+      "categories": []
+    },
+    "T24": {
+      "categories": []
+    },
+    "T25": {
+      "categories": [
+        3,
+        5,
+        7
+      ],
+      "note": "registration/plates 4 months late -> 3; promised callbacks never made -> 5?; son treated rudely by a manager -> 7",
+      "decision": "Ray: keep 5 (broken callback promise is separate from the paperwork delay)"
+    },
+    "T26": {
+      "categories": []
+    },
+    "T27": {
+      "categories": []
+    },
+    "T28": {
+      "categories": [
+        2
+      ],
+      "note": "salvage car with cheap parts, coolant reservoir hole never repaired, used battery. Mileage-fraud 'investigation' is not about the reviewer's own car."
+    },
+    "T29": {
+      "categories": []
+    },
+    "T30": {
+      "categories": []
+    },
+    "T31": {
+      "categories": []
+    },
+    "T32": {
+      "categories": []
+    },
+    "T33": {
+      "categories": [],
+      "note": "disappointments were at other dealerships"
+    },
+    "T34": {
+      "categories": []
+    },
+    "T35": {
+      "categories": []
+    },
+    "T36": {
+      "categories": []
+    },
+    "T37": {
+      "categories": []
+    },
+    "T38": {
+      "categories": []
+    },
+    "T39": {
+      "categories": [],
+      "note": "complaints about finance managers are about other dealers in general"
+    },
+    "T40": {
+      "categories": []
+    },
+    "T41": {
+      "categories": []
+    },
+    "T42": {
+      "categories": [],
+      "note": "challenging time was at other dealerships"
+    },
+    "T43": {
+      "categories": []
+    },
+    "T44": {
+      "categories": [
+        2,
+        5,
+        7
+      ],
+      "note": "2: damaged aftermarket front lip during repair (unresolved; the mirror itself was eventually fixed). 5: manager never called, same-day promise broken. 7: unprofessional, unfriendly sales reps."
+    },
+    "T45": {
+      "categories": [
+        1
+      ],
+      "note": "$2,000 non-removable anti-theft fee, online price not real. But reviewer did not buy, and the prompt requires the customer to actually have been charged.",
+      "decision": "Ray: label 1 even though not purchased. NOTE: broader than the prompt, which requires an actual charge, so a model miss here is a guideline gap rather than a model error"
+    },
+    "T46": {
+      "categories": [],
+      "note": "ongoing issues resolved by this team"
+    },
+    "T47": {
+      "categories": [
+        2
+      ],
+      "note": "'assured ... top performing truck', transmission fried within 50-78 miles"
+    },
+    "T48": {
+      "categories": [
+        4,
+        6,
+        7
+      ],
+      "note": "4: pressured into a deal they did not want. 7: rude, condescending. 6 (perceived wealth: 'as if we didn't belong there', 'don't know what luxury is')?",
+      "decision": "Ray: add 6 (perceived wealth)"
+    },
+    "T49": {
+      "categories": []
+    },
+    "T50": {
+      "categories": []
+    }
+  }
+}

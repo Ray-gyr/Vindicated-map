@@ -1,0 +1,357 @@
+{
+  "seed": "vindicated-test-v1",
+  "source": "raw_reviews.csv (text-matched exclusion)",
+  "n": 50,
+  "reviews": [
+    {
+      "test_id": "T01",
+      "text_hash": "00ba9ccbaff1",
+      "place_id": "ChIJc2lSD6jPwoARMqcArDw5fT4",
+      "rating": 5,
+      "text": "The place was amazing hassle free and very direct i recommend any to come here and grab a vehicle I was impressed with the authenticity that was given nothing was forced and everything laid out"
+    },
+    {
+      "test_id": "T02",
+      "text_hash": "027306b5ac2e",
+      "place_id": "ChIJzQITi1fTwoARTQOQRglEIEM",
+      "rating": 1,
+      "text": "Customer service, after service support and vehicle quality are horrible. Good luck trying to get a hold of someone. They are more interested in selling a used Tesla and hope to never hear from you again.\nAll of their cars are filthy. The vehicles show that they do not care about the quality of their vehicles or customer. Most of their vehicles are outside their own acceptable used vehicle standards.\nIf you want a used Tesla but don’t care about quality, it’s good to buy from Tesla. Otherwise, I would buy elsewhere if you want a clean quality vehicle."
+    },
+    {
+      "test_id": "T03",
+      "text_hash": "028471009765",
+      "place_id": "ChIJpwq2xHot3YARAaw6T93imL0",
+      "rating": 5,
+      "text": "I had a great experience at Land Rover Range Rover Cerritos, thanks to the excellent service from the service advisor Ivan Jesus Padilla and Margaret Ezzo, From start to finish, everything was handled professionally and smoothly.\n\nIvan was knowledgeable, communicative, and took the time to explain what was going on with my vehicle without any pressure or upselling.\n\nThe process was efficient, timelines were clear, and my car was returned in great condition. It’s refreshing to work with someone who genuinely cares about customer service. I really appreciate the help and will definitely be coming back for future service. Highly recommend!  Ask for Ivan easy to work with."
+    },
+    {
+      "test_id": "T04",
+      "text_hash": "02fa5df738d7",
+      "place_id": "ChIJ9eZ6v0LTwoARkMGrq-B6yFg",
+      "rating": 5,
+      "text": "White Glove Service Anyone???\n\nI want to give a huge shoutout to Mel for providing EXCEPTIONAL customer service as our car had a warranty issue needing service.\n\nMel’s team over at McKenna Porsche jumped on it ASAP, had our car picked up….delivered a loaner…and just dropped off our Cayenne GTS fixed and washed all to our doorstep.\n\nWe never left our home!!!\n\nThanks for being amazing brand ambassadors to Porsche"
+    },
+    {
+      "test_id": "T05",
+      "text_hash": "05aa681410b7",
+      "place_id": "ChIJGQpIS7_SwoARqHqe1KGzxN4",
+      "rating": 5,
+      "text": "⭐⭐⭐⭐⭐\nWe had an amazing experience buying our car at the Toyota dealership in Imperial. We truly appreciate the outstanding support and professional service from Karla T, our sales advisor, and José from the finance department. They were incredibly kind, friendly, and attentive, taking the time to explain everything clearly to my parents and me. They made us feel comfortable and confident throughout the entire process. We loved the experience and highly recommend them!"
+    },
+    {
+      "test_id": "T06",
+      "text_hash": "0665731a4b84",
+      "place_id": "ChIJyxIsvvTNwoARPNAGIhIjpmo",
+      "rating": 5,
+      "text": "just bought a new '26 zx6r with the help of Sam from sales and Jay from service. both made the process so smooth, probs never going back to Bert's lol. will definitely be returning for any future bike purchases :)"
+    },
+    {
+      "test_id": "T07",
+      "text_hash": "06d655cbac8c",
+      "place_id": "ChIJldcV1I233IARa31euyl6NBY",
+      "rating": 1,
+      "text": "When people are on your lot looking at cars it would be nice IF you had salesmen available to greet them. Not only was my son not able to find a sales associate but someone else looking to buy a car thought my son worked there. This place is a joke, we will take our business elsewhere where it can and will be appreciated. He called your phone number and only was able to have AI available, this is just sad that you can go to so many other places and they flock to you so quickly. This place was like a Ghost Town."
+    },
+    {
+      "test_id": "T08",
+      "text_hash": "072386220291",
+      "place_id": "ChIJ0eMPQa7JwoAREYEwf8Fp8tQ",
+      "rating": 1,
+      "text": "Trash cars"
+    },
+    {
+      "test_id": "T09",
+      "text_hash": "07599e80f68a",
+      "place_id": "ChIJ6TJtmzQow4ARYX8T5WbrUQA",
+      "rating": 5,
+      "text": "I normally don’t review establishments or people reviews but I just want to give a shout out to John Masoud (sales manager) and to Gerson Pavon at Toyota of West Covina. We initially went to see a used Grand Highlander, and we were already taking number but John Masoud chatted with my wife explained that if we’re interested he has a brand new grand highlander same specs same color and he said he would be able to help us with a brand new car rather than the used one, and didn’t want to release the used car until he was sure that we can get it as CPO. He’s a man of his words, promised he would assist us acquiring running boards for the car and he did and he also helped booking for the installation. We know he’s busy, but we had patience and he made it happen. Very chill guy but very busy too. Gerson wasn’t pushy at all, when we test drove the first car he wasn’t rushing even if it was close to 9 pm already. Very responsive thru text. Me and my wife appreciate you both. Thanks for the assistance on our 2025 Grand Highlander! Cheers to the new year! I will refer people to look for you at Envision."
+    },
+    {
+      "test_id": "T10",
+      "text_hash": "0759f54fb3fa",
+      "place_id": "ChIJgVyM03XDwoAR6Al_IMg2B8w",
+      "rating": 5,
+      "text": "This was by far our best car buying experience. From start to finish everything went smoothly and even though we just stop by to look we walked away with a nice car at a good price. The sales staff Charlotte, Sam but especially Jose Hurtado the general manager went out of their way to make us feel like family. Thanks again for the goodies and the great impression you made with me and my wife and I look forward to purchasing another vehicle Very soon."
+    },
+    {
+      "test_id": "T11",
+      "text_hash": "08a02aa17150",
+      "place_id": "ChIJc2lSD6jPwoARMqcArDw5fT4",
+      "rating": 5,
+      "text": "Herrera Auto sales is the best out there no matter what the best choice I ever made. They have worked with me and have saved me so many times. I most definitely will continue to bye my cars  from Herrera Auto sales I’m one happy satisfied, customer"
+    },
+    {
+      "test_id": "T12",
+      "text_hash": "0917163ca334",
+      "place_id": "ChIJtzDVemqlwoAR_AcGUERpuMw",
+      "rating": 5,
+      "text": "Andrea Parks at Polestar Los Angeles is amazing! This is our second Polestar purchase with her and she has been so helpful every step of the way. She makes the process smooth, easy, and stress-free, and she’s incredibly personable and great to work with. We’ll definitely be back when it’s time for our next Polestar, highly recommend asking for Andrea!"
+    },
+    {
+      "test_id": "T13",
+      "text_hash": "098ab5da5779",
+      "place_id": "ChIJbetahw7IwoARXCjDXAFE7LA",
+      "rating": 5,
+      "text": "I bought a truck three years ago, and it turned out to be very good, Mr. Chris was very kind, and I'm about to buy another truck."
+    },
+    {
+      "test_id": "T14",
+      "text_hash": "09c440b99ce6",
+      "place_id": "ChIJzTY-GEDTwoARJAjJ7upSNxg",
+      "rating": 1,
+      "text": "I originally left a 5-star review because the customer service was great and I genuinely trusted Eric. He assured me that if anything happened with the car, I could reach out to him. He also told me the vehicle should last a good amount of time and that I could even drive it to Vegas despite the high mileage.\n\nI purchased the car in September 2025. By December 24th — not even three months later — the car completely broke down. The transmission failed. I took it to AAMCO for inspection and was quoted over $5,000 to replace the transmission, which is about what I paid for the car itself.\n\nI have reached out multiple times. While he did offer to pay half of the repair cost, it is only if I tow the vehicle to his mechanic, which I no longer feel comfortable doing. After this experience, I don’t have confidence in the situation.\n\nAs a mother of three small children, being left without reliable transportation has been extremely stressful and difficult. I feel misled about the condition and reliability of the vehicle, and I am deeply disappointed in how this has turned out.\n\nBased on my experience, I cannot recommend this dealership."
+    },
+    {
+      "test_id": "T15",
+      "text_hash": "0ba03bf06e62",
+      "place_id": "ChIJBSinUb7SwoARfr6a1XO5JL4",
+      "rating": 5,
+      "text": "Great staff.. super fast and easy.. they don’t beat around the bush. They great straight to business and get it down.. I tried for months to buy a car and could not get approved anywhere.. hertz got me approved with zero down.. super grateful for them.. thank you"
+    },
+    {
+      "test_id": "T16",
+      "text_hash": "0bd38267e77c",
+      "place_id": "ChIJ8a9fI87SwoARx1iG2fbaxmw",
+      "rating": 5,
+      "text": "Good discount on cars and the mechanics know their stuff and help you as much as possible ."
+    },
+    {
+      "test_id": "T17",
+      "text_hash": "0c37d9746eca",
+      "place_id": "ChIJgVyM03XDwoAR6Al_IMg2B8w",
+      "rating": 5,
+      "text": "Bruce was a great and efficient salesman! Gave me a great deal on a used E class and did a phenomenal job with the entire buying journey. Highly would recommend coming in and buying a car from him!\n\nBilly in finance was great too, he gave me a great interest rate on the car. Overall everyone was extremely hospitable and I would buy my next Mercedes again from here :)"
+    },
+    {
+      "test_id": "T18",
+      "text_hash": "0c67f6bfbcdc",
+      "place_id": "ChIJoUdyHZrSwoARO2UbFRbc51s",
+      "rating": 5,
+      "text": "This is the best new and pre-owned BMW dealer in the Los Angeles area, period! One of the most pleasant car buying experiences! My wife and I went in to look at new cars across the street, and decided to see what they offer in the pre-owned  certified department. The salesman from the BMW across the street came with us as well and patiently showed us the cars there.. we were in love with BMW i3 and found a really nice 2014 i3 that was in like new condition. The salesman was working with us on the price, financing and answer our questions to the best of his knowledge. We also had help of BMW's Genius (like Apple Genius) who provided a great overview of the technology in this super advanced i3 electric car (granted it started in 2014 but coming from 2004 car we were very impressed).  As we were working on the paperwork for the i3, we asked about the 5-series pre-owned certified and the salesman showed us a really nice like-new condition 2014 528i as well. While the i3 will be for my wife, this 528i would be the go-to car for long road trip and for better comfort.. so we talked with Rob the sales manager and was able to work out a great deal for both cars! thanks you so much for such great experience.. although we spent 6 hours at the dealer, but we drove away 2 cars! thanks again Rob, for everything and for your patience. we really appreciate it and how you're so straight forward and open with us."
+    },
+    {
+      "test_id": "T19",
+      "text_hash": "0e0e3876986d",
+      "place_id": "ChIJZbGvLOG5woAR-GmC1BR63mM",
+      "rating": 5,
+      "text": "I always have a great experience at this Jaguar dealership in LA. I’m new to the area, so this is a new dealership for me, and they’ve made the transition incredibly easy. Even when I’m coming in because something’s wrong with my car, the visit is genuinely pleasant which says a lot.\n\nMy service advisor, Brooke is incredibly helpful, informative, and responsive, and always takes the time to explain what’s going on without ever making things feel stressful or rushed. Communication is clear, timely, and professional every step of the way.\n\nIt’s rare to actually enjoy going to a dealership when you’re dealing with car issues, but Brooke makes it easy. 10/10 Highly recommend."
+    },
+    {
+      "test_id": "T20",
+      "text_hash": "1027126547d7",
+      "place_id": "ChIJLTwCZqC-woARXTfVxasPy_Q",
+      "rating": 4,
+      "text": "Beautiful new facility. Brought vehicle here for routine maintenance service and received friendly rep and complimentary uber shuttle back home. Vehicle maintenance was completed promptly. Here’s some feedback for improvement: 1. I tried to schedule appointment online and it didn’t work. I then messaged AND called after hours requested an appointment multiple times left messages and never received any follow up I had to follow up myself. 2. I received an astronomical repair quote even though I had been regularly maintaining the vehicle at another rover dealer which is suspicious."
+    },
+    {
+      "test_id": "T21",
+      "text_hash": "1131abc74539",
+      "place_id": "ChIJEfcjIivHwoAR-9iYu87tIro",
+      "rating": 1,
+      "text": "Service is horrible. I waited an hour, passed by 20 Mechanics before getting any help, and the area was not busy at all, just poor services all around."
+    },
+    {
+      "test_id": "T22",
+      "text_hash": "139516672778",
+      "place_id": "ChIJpwq2xHot3YARAaw6T93imL0",
+      "rating": 5,
+      "text": "Steven and Scott are very nice, Scott the finance manager was able to lower my payment from $760 to $699 after we talked, and he got me approved with $0 down. Scott helped me add gap insurance making my interest rate go down and saved me a lot of money. Steven was a pleasure to be around and always smiling. I walked away buying my dream car for a very reasonable price, a used 2021 Jaguar."
+    },
+    {
+      "test_id": "T23",
+      "text_hash": "14dba97c3608",
+      "place_id": "ChIJN-ikSb_SwoARZLB9sFMGp_M",
+      "rating": 5,
+      "text": "This morning I went into the service department and Edgar who was behind the service counter was amazing. I purchased a wiper for my driver side and he offered to put it in for me. I really loved how friendly and professional he was throughout the transaction. He came out to my car and installed the new wiper - what a guy!! I will definitely be back. Thank you again Edgar, I really appreciate your kindness and attention to detail."
+    },
+    {
+      "test_id": "T24",
+      "text_hash": "153ae5e71a50",
+      "place_id": "ChIJ9eZ6v0LTwoARkMGrq-B6yFg",
+      "rating": 5,
+      "text": "Terrific experience!  I recently purchased a 2026 911 GTS from this Team and strongly recommend you buy here.  I worked with Salman (“Sam”) Ali who demonstrated strong working knowledge of the Porsche line as well as which buying opportunities would hold up best over time.  The paperwork was pre-prepared and the process was quick and efficient.  Overall, 5 Stars for inventory, sales and the final process of paperwork.  I look forward to taking advantage of McKenna’s superior customer service when the 911 requires service."
+    },
+    {
+      "test_id": "T25",
+      "text_hash": "163cfacc3a17",
+      "place_id": "ChIJSzLLPEjRwoARWtUqG_dBkHI",
+      "rating": 1,
+      "text": "if I could give this dealership negative stars I would.  No one EVER answers the phone, they hide behind AI, make appointments to call you and NEVER do.  I've made two.  Bought my Tesla four months ago,  still waiting to speak to someone regarding my registration and license plate.  My son got through once and was treated quite rudely by Debra, a \"manager\" who doesn't know how to manage herself.  I live in LA and  will have to waste my time driving 30 minutes each way to resolve my issue.\nI give this dealership a minus minus minus."
+    },
+    {
+      "test_id": "T26",
+      "text_hash": "18a193dca386",
+      "place_id": "ChIJe_csWlZK3YAR5RpLiDa8-o8",
+      "rating": 5,
+      "text": "I would do business with DCH anytime and would refer friends and relatives because of the time and care they show customers. They work with you rather than trying to get a car off the lot for sales quota. Have to give a special thanks to Mr. Lyndon Bull who handled outta transactions and Mr. Everett who initially took our call to schedule the appointment. Outstanding dealership! My nephew loves his Ford Fusion!"
+    },
+    {
+      "test_id": "T27",
+      "text_hash": "19601810e017",
+      "place_id": "ChIJhedNkHct3YARRHc0WbBTac0",
+      "rating": 5,
+      "text": "I had a wonderful experience at Cerritos Dodge. I was assisted by George G., who provided extensive knowledge on every vehicle I was interested in. I was able to trade in my previous vehicle and get the car of my dreams. He made the entire process smooth, transparent, and low-pressure.\n\nFrom beginning to end, George communicated everything clearly and effectively. He helped me understand the pricing and financing, and he had a lot of patience with both me and my family. We are very happy with our new vehicle and will be returning soon to see George G. again to purchase a vehicle for my husband."
+    },
+    {
+      "test_id": "T28",
+      "text_hash": "1ae20b88f97d",
+      "place_id": "ChIJAQAAAAzJwoARbbjaCVt6xj4",
+      "rating": 1,
+      "text": "Save your time and money... Salvage cars repaired with cheap auto parts. My coolant reservoir had a major hole in it and Oscar never repaired it. Battery was a $25 used battery and I replaced it with a $250 battery. Oscar doesn't care about his business or his customers because he's a dirty car salesman. I'm surprised they are still in business. And beware of the mile gauging fraud as well. He is being investigated at this time for that."
+    },
+    {
+      "test_id": "T29",
+      "text_hash": "1b95489f28a2",
+      "place_id": "ChIJZbGvLOG5woAR-GmC1BR63mM",
+      "rating": 5,
+      "text": "Misko was the absolute best!  He kept me in the loop during  every phase of the purchase process.\n\nHe was also very considerate in understanding that my priority was my new 2-week old baby who was at home.  With that knowledge Misko also focused on getting me back home to my new family and also checking in on the baby during our update phone calls. His concern was not simple focused on the sale of a car, it was apparent that my overall well being was paramount!  Thank you Misko!"
+    },
+    {
+      "test_id": "T30",
+      "text_hash": "1c254a194078",
+      "place_id": "ChIJ0eMPQa7JwoAREYEwf8Fp8tQ",
+      "rating": 5,
+      "text": "Great place! Easy to talk to"
+    },
+    {
+      "test_id": "T31",
+      "text_hash": "1cbfc88578c5",
+      "place_id": "ChIJeXLblJnSwoARmEsuHPzn7mU",
+      "rating": 5,
+      "text": "Ask for Edgar!!!!! From the moment we walked into BMW McKenna, Edgar made us feel genuinely welcomed. He was extremely helpful, sweet, and truly excited to assist us. He offered us water and coffee right away and took the time to answer every single question with patience and professionalism.\n\nWhat really stood out was how far he went to ensure we were confident and comfortable with our decision. He even brought down two different cars so we could compare them side by side and thoroughly explained the differences and features of each vehicle. His product knowledge and presentation skills are easily a 10/10.\n\nEdgar never made us feel pressured. Instead, he stayed supportive, honest, and genuinely committed to helping us get the best deal possible. When my wife felt unsure at moments, he reassured her, walked her through everything with patience, and made sure she felt completely supported.\n\nAnd here’s another small but meaningful detail — It was pouring outside, and Edgar went above and beyond by getting my wife an umbrella so she wouldn’t get soaked while checking out the cars. That level of thoughtfulness says everything about his customer service. He went as far as even talking about family, soccer, education, and his journey in sales. He stayed with us the entire three hours — Even after we agreed on numbers. Those personal touches really matter. It’s rare to find a sales rep who isn’t just focused on closing a deal, but on building lifelong customers. We genuinely enjoyed our experience, he gained a lifelong customer from us and we will absolutely continue to buy from him.\n\nWe also worked with Roxanna in finance, and she was just as wonderful. Super sweet, funny, and she made the paperwork process feel comfortable and stress-free.\n\nIf you’re shopping for a BMW, ask for Edgar — You will be in the BEST hands. And a big shoutout to Roxanna for making the final steps just as pleasant. Highly, highly recommend!"
+    },
+    {
+      "test_id": "T32",
+      "text_hash": "1cdb59ca720f",
+      "place_id": "ChIJhwrQkCky3YARxQnrNuHjfxg",
+      "rating": 5,
+      "text": "While I definitely surprised Jack with my negotiating style, he survived and we arrived at a great price for a brand new 2025 4Runner SR5. Jack personally delivered our new SUV to our front door as promised. Great customer experience for sure! Ask for Jack he's a great guy and super helpful!!"
+    },
+    {
+      "test_id": "T33",
+      "text_hash": "1d1f52a09e3e",
+      "place_id": "ChIJe_csWlZK3YAR5RpLiDa8-o8",
+      "rating": 5,
+      "text": "Thad an excellent experience at DCH Toyota of Torrance.\nAfter disappointing experiences at other dealerships, this team truly stood out.Christie Saephan was friendly, professional, caring, and very efficient. She made everything smooth and fast while answering all my questions. I felt respected and valued.\nThe finance gentleman was also excellent and made the paperwork simple and stress-free.\nHighly recommend!"
+    },
+    {
+      "test_id": "T34",
+      "text_hash": "1f2d8ef26478",
+      "place_id": "ChIJU64wBaSxwoARETcIlvcloWw",
+      "rating": 5,
+      "text": "We had a great experience at this dealership. From the moment we walked in, the process was smooth and straightforward. Brenda was extremely helpful, knowledgeable, and patient throughout the entire purchase. She took the time to explain all the details clearly, answered all of my questions without hesitation, and made sure I felt comfortable with every step.\n\nWhat I appreciated most was that there was no pressure. She genuinely worked to get me the best possible deal and made the financing process simple and transparent. Communication was excellent, and everything was handled professionally and efficiently.\n\nIf you’re looking for someone who is honest, responsive, and truly cares about customer satisfaction, I highly recommend working with Brenda. I would definitely return for my next vehicle purchase."
+    },
+    {
+      "test_id": "T35",
+      "text_hash": "1f41bb5afe20",
+      "place_id": "ChIJP6vMznAt3YARg8cg7U_gy7s",
+      "rating": 5,
+      "text": "Just picked up our 2026 Honda CR-V Hybrid Sport Touring and couldn’t be happier! Huge thanks to Susanna Yim for making it happen,  she made the whole process smooth, quick, and completely hassle-free. No time wasted, just great service and an amazing car! Highly recommend reaching out to Susanna if you’re looking for your next Honda."
+    },
+    {
+      "test_id": "T36",
+      "text_hash": "1ffcb74876a3",
+      "place_id": "ChIJLSrW7ugz3YARF5nyeJUFflY",
+      "rating": 5,
+      "text": "Great experience! First time buying a car and  Jose was such a great help at getting us a great price, beautiful car and even a great insurance price! He explained everything in great detail. He touched all bases and he took his time getting everything done for us. He went to great lengths to help my husband and I since we had bad credit. Absolutely great experience. Was so blessed to find this place and such great help!"
+    },
+    {
+      "test_id": "T37",
+      "text_hash": "207a46441b17",
+      "place_id": "ChIJzTY-GEDTwoARJAjJ7upSNxg",
+      "rating": 5,
+      "text": "I recently bought a 2013 Honda Accord from Green Owl Motors and I truly had an awesome experience with Eric. It was my first time buying a car and I was extremely nervous as I have never gone through that process before and Eric exceeded my expectations. He made it a great first experience and made it a very smooth process. He answered every question I had and explained everything to me and updated me every step of the way. I highly recommend working with Eric, you won’t regret it!"
+    },
+    {
+      "test_id": "T38",
+      "text_hash": "208236fbb27f",
+      "place_id": "ChIJ6TJtmzQow4ARYX8T5WbrUQA",
+      "rating": 5,
+      "text": "I purchased a Sienna on March 4th and had a great experience with this dealership. I especially want to thank the wonderful sales representative, Juno, for all her help. She was very patient and took the time to go through all the questions and situations I asked about. Her explanations and support were extremely helpful throughout the entire car-buying process.\n\nThe staff at the dealership were all friendly and professional, which made the experience even better. I truly appreciate the service I received.\n\nHighly recommend this dealership, and I strongly recommend working with Juno if you’re planning to buy a car!"
+    },
+    {
+      "test_id": "T39",
+      "text_hash": "21772e253c2b",
+      "place_id": "ChIJza2hToPHwoARZ0ur0j7hZQg",
+      "rating": 5,
+      "text": "Eden Motor Group has been around for over 30 years and is a locally owned 2nd generation family run business that prides itself on providing customers with a positive experience and maintaining good reputation for customer service.  They are conveniently and centrally located area near Olympic Blvd and Vermont Ave.\n\nI sold 2 of my cars at Eden Motor Group and had a very positive experience.  The first car that I sold was a Land Rover Velar.  The second car that I sold was a Dodge Challenger.  I received more money than what Carmax offered to me for both cars.  I highly recommend Eden Motor Group for selling your cars to get more money than what Carmax will offer you.  I always recommend to all my friends and family to go to Eden Motor group to sell their cars.\n\nYou also get a much more personalized and friendly experience when purchasing new vehicles too.  I found that the pricing is better than what I would pay through car dealers.  You also don't have to deal with the Finance Managers at car dealers where they try to sell you everything and anything like extra paint protection and pressuring you to purchase miscellaneous items that you don't need through the car dealer buying experience.\n\nEden Motor Group also offers DMV services like registration renewal, so you don't have to make an appointment or wait in long lines at the local DMVs."
+    },
+    {
+      "test_id": "T40",
+      "text_hash": "23cdf31325f9",
+      "place_id": "ChIJF5oc_pfJwoARaFq--jg-cvc",
+      "rating": 5,
+      "text": "Great place, I highly recommend it! They also do excellent mechanical work!"
+    },
+    {
+      "test_id": "T41",
+      "text_hash": "241cba45403f",
+      "place_id": "ChIJLe3Nh5nSwoARhqzhx0NzNJY",
+      "rating": 5,
+      "text": "Unbelievable fantastic, over the top experience at McKenna Audi.  Yoshin was so nice…she had a big red bow on the car waiting for us when we arrived….posted great pictures of us and the car on social media.  A truly pleasurable experience.  The general manager, Dalius is an outstanding individual who made the buying experience seamless.  He stayed in contact with us before, during and after the sale to make sure all of our needs were met.  The McKenna group has customer serve perfected.  Thank you for a great experience."
+    },
+    {
+      "test_id": "T42",
+      "text_hash": "25241c0193ad",
+      "place_id": "ChIJQzRFOnbc3IARzSuLv4cE_cw",
+      "rating": 5,
+      "text": "We had such a challenging time at several dealerships trying to find the right vehicle for our nephew, but everything changed when we met Adrian Martinez at Toyota of Tustin. From the moment we called, Adrian had the vehicle pulled up and ready for our appointment, talk about top-notch service! The entire process was stress-free, and honestly a great experience. His genuine interest in helping us get exactly what we needed truly stood out. His follow up and follow through was so appreciated. If you’re shopping for a vehicle, do yourself a favor and ask for Adrian Martinez. We are incredibly happy with our purchase and so grateful for his help!"
+    },
+    {
+      "test_id": "T43",
+      "text_hash": "25ef475c32c7",
+      "place_id": "ChIJhwrQkCky3YARxQnrNuHjfxg",
+      "rating": 5,
+      "text": "Visited this place second Saturday of August near closing time (8pm).  Was greeted by Salesman by name of Esteban Mercado who turned out to be very friendly and helpful plus he showed the utmost patience to boot.  Showed us around the lot, viewing a good many SUVs and trucks, both 'New' 2025s and Certified Used as well.  Also met Donny who was one of the Sales Mgrs on duty that night.  All the staff showed a good amount of professionalism and were courteous too.  I'm usually quite loyal to Our Great 🫡 American 🇺🇲 brands but it does seem like the folks at West Coast Toyota may just squeeze a 4Runner out of us someday soon, thanks 😁👍."
+    },
+    {
+      "test_id": "T44",
+      "text_hash": "265eefdcd8cb",
+      "place_id": "ChIJeXLblJnSwoARmEsuHPzn7mU",
+      "rating": 1,
+      "text": "Probably the worst BMW dealership I’ve ever dealt with.\nLet’s start with the sales reps—unprofessional, unfriendly, and difficult to work with. I was stuck at the dealership for over 5 hours just to finalize paperwork and buy the car. The entire process was painfully slow and completely inefficient.\n\nAfter driving the car for a week, I noticed the passenger side mirror was broken. I checked the photos I took before purchasing the car and confirmed the mirror was already damaged. I brought the car back to the dealership and—of course—they initially insisted that I had “checked the car before buying it.” But when I asked them to pull up the photos they had posted online, it clearly showed the mirror was already broken before the sale. They had simply missed it.\n\nFixing the mirror turned into another nightmare. Communication was poor at every step. They scheduled a repair appointment without even asking for my availability. I was told a manager would call to coordinate drop-off logistics—unsurprisingly, no one ever did.\n\nWhen I rescheduled online and took half a day off work to go in, I arrived to find that no one at the dealership had any idea about my appointment. No one knew what was going on. They had originally told me the mirror replacement would be done the same day, but after waiting around 45 minutes, I was informed it wouldn’t be ready that day after all—I had to come back the next day to pick it up. I asked for a loaner car, and they asked for a $200 deposit. What a mess.\n\nI come from the car industry myself, so I know what a proper dealership experience should look like. This was by far the worst I’ve ever encountered. I strongly recommend avoiding this place if you can.\n\nUpdated Review – Saturday, June 28, 2025\n\nWhat should have been a simple 2-hour mirror fix turned into a 4-day ordeal. I dropped off my car on Tuesday, and it wasn’t ready until late Friday.\n\nTo be fair, Henry did attempt to make up for the delay by offering a complimentary service, which I appreciated. However, that doesn’t change my overall experience with their customer service — it was inefficient, frustrating, and far from what you’d expect from a certified BMW dealership.\n\nTo make things worse, they damaged my aftermarket front lip during the repair. I noticed it right there at the dealership when I picked up the car. But honestly, after everything I had already gone through, I didn’t have the energy to deal with them anymore and decided to take the loss.\n\nI’ve attached before-and-after photos taken at the dealership showing the damage."
+    },
+    {
+      "test_id": "T45",
+      "text_hash": "276380c87f35",
+      "place_id": "ChIJldcV1I233IARa31euyl6NBY",
+      "rating": 1,
+      "text": "Really unfortunate.  They have great prices online and my experience was positive until it came to the negotiating.  Just beware that they add on a $2,000 anti-theft fee (which is completely unnecessary for teslas or any car with cameras).  It is apparently not removable and the online price is not the real price.  If they removed this fee, I would have been happy to purchase the vehicle and leave a 5 star review."
+    },
+    {
+      "test_id": "T46",
+      "text_hash": "277d864461fd",
+      "place_id": "ChIJzVXTxki3woARORkBgDcnJHQ",
+      "rating": 5,
+      "text": "I had the pleasure of seeing Wesley, Nathan, and Jose go above and beyond to assist my boss, a long-time Tesla owner and stockholder. He had been dealing with some ongoing issues with his Tesla X and had reached a point where he was frustrated and considering leaving the brand after months of disappointment. But thanks to the exceptional care and attention from this team, they managed to resolve the issues and even exceeded his expectations.\n\nMy boss is a tough guy and doesn’t often show appreciation, but these guys were able to manage his emotions and provide truly 5-star service. Their professionalism, patience, and expertise helped restore his faith in Tesla. In fact, after this experience, he just bought another Tesla—the Cybertruck—and now has all the models! He also recently ordered the Tesla Semi for his import/export business.\n\nOne of the perks of being his assistant? I get the pleasure of driving (or more accurately, sitting in) any of these amazing vehicles while they drive themselves. It's a nice bonus, and honestly, it’s a little hard to go back to regular cars after that!\n\nThanks to Wesley, Nathan, and Jose, my boss is once again a loyal Tesla customer, and we couldn’t be more grateful for their outstanding service!\""
+    },
+    {
+      "test_id": "T47",
+      "text_hash": "281889cb3b4d",
+      "place_id": "ChIJ1R_fGRK4woARj3E22X3WKn4",
+      "rating": 1,
+      "text": "Bought a truck from them cash\n\nTest drive went great. Sadly 50 miles into home, check engine light on, once truck was fully heated - transmission was fried, turbo clogged, I could go on….\n\nFriendly, yes, welcoming sure!\n\nBut a test drive - 10-30 mins … can’t tell much especially a diesel.\n\nWish I could have more time to go over the truck - 14k cost me an additional 5 thousand dollars of my own personal parts and labor! Thankfully I know how to work on diesels!\n\nDo I recommend? No….\n\nIf you know what you’re doing, go for it.\n\nShould have fought for a few thousand less…. Everything was changed fluid prior, oil, trans etc…. Was changed …. Worked for test drives, got 100 miles away, check engine light came on and it ended up costing me 5000$ with my own labor.\n\nYou take a risk buying used - private or dealer.\n\nDo not recommend …. !!!!!!!!\n\nI just wish this company and individual was more honest.\n\nTruck runs great not, but again, 5k later…. So thankful I work on my own vehicles.\n\nParts replaced;\n\nTransmission Valve body and solenoids - plus trans fluid and filters\nDiesel Particulate Filter\nCleaning of Exhaust pressure sensor clean out\nCleaning my of VGT Turbo\nFuel tank full of water ( filters included )\nAC compressor leaking ( filled with Freon and Stop leak ) Freon was literally leaking out of compressor body once serviced\n\nBad call on me, trusting such a person / dealer\n\nJust be honest - I have looked at over 50 trucks to purchase for my business, but I was assured over and over that this was a top performing truck.\n\nDidn’t even make it home before the truck went into limp mode and service lights came on. Less\nThan 78 miles!\n\nBuyers beware, auction cars and trucks, no additional information will be shared / they will send them to a local shop and change fluids - after that - you are on your own.\n\nI should have seen the warning signs, but I was dumbfounded. My fault for sure.\n\nLessened learned, do yourself a favor and find another spot to buy a vehicle.\n\nI’d rather share my story then to see another person taken advantage of.\n\n50:50 my fault - I should have known better\n\nBut so should they!"
+    },
+    {
+      "test_id": "T48",
+      "text_hash": "28cdc97b8133",
+      "place_id": "ChIJLe3Nh5nSwoARhqzhx0NzNJY",
+      "rating": 1,
+      "text": "McKenna Audi gave us one of the most disrespectful and unprofessional dealership experiences we’ve ever had. What makes it worse is that it started off great — the test drive was smooth, the vehicle walk-through was thorough, and everything initially felt professional and welcoming. The moment we sat down at the desk and the numbers came out, the entire attitude shifted. Both sales and finance staff became rude, condescending, and dismissive. We were spoken to as if we didn’t belong there, with comments implying we “don’t know what luxury is” and have never been in a luxury store before. To top it off, they actually used Ferrari as an example to explain “how luxury works” — which was not only arrogant but completely irrelevant considering we were shopping for an Audi. It felt less like a sales conversation and more like being talked down to by people trying to feel superior. They completely ignored what we clearly stated we did not want and instead tried to pressure us into buying something we were 100% not interested in, claiming it would “get our foot in the door for the future.” There was no effort to listen, no flexibility, and no respect. When we refused to be pushed into a deal we didn’t want, they made zero attempt to work with us, correct their behavior, or keep our business. Letting us walk out without hesitation said everything about how they value customers. If this is McKenna Audi’s idea of luxury, it’s embarrassing. Luxury isn’t talking down to people — it’s knowing how to treat them. McKenna Audi clearly doesn’t. HORRIBLE"
+    },
+    {
+      "test_id": "T49",
+      "text_hash": "2a823a2d226e",
+      "place_id": "ChIJ78ITO3ct3YARjJZyN0Rfvx8",
+      "rating": 5,
+      "text": "February 25th 2026\n\nThis is a five-star review for salesman extraordinaire Shelton Webb, who helped me through the process of buying Toyota's current hottest seller the RAV LE hybrid, easily the best car in its market niche. They are flying off the floor so fast it is difficult to buy one, so Shelton suggested putting down a $500 deposit, and helped me select the color,  interior, and features I wanted. Once the car was in stock we got the deal done in one day,  mainly due to Shelton's extraordinary resilience, goodwill and courtesy, stamina, and ability to maneuver what turned out to be a winding path to the purchase goal.\n\nI like his attitude of good for the customer and good for the dealer, for it makes for a satisfied customer and repeat business and multiple referrals to friends. Time to give Shelton that big raise he's so richly deserves, and give him the salesman of the year award with a generous financial bonus.\n\nSIncerely yours,\nWilliam Parmenter\n\nAnd as a side note I'm going to mention this is the fourth new car I purchased at this dealership."
+    },
+    {
+      "test_id": "T50",
+      "text_hash": "2bc6e442328c",
+      "place_id": "ChIJT5rPcYPUwoAR2OI3U_I5KWY",
+      "rating": 5,
+      "text": "I am thrilled to share my experience with Toyota of Whittier, where I've just started my fourth lease! Each vehicle I’ve leased from this location has been maintained in excellent condition, thanks to their convenient Toyota Care program, which I highly recommend. It has saved me the hassle of searching for a reliable, affordable service provider.\n\nI had the pleasure of being assisted by Handriel Orzal, Sales Associate, and Roberto Odgers, Fleet Manager. Both were incredibly accommodating, ensuring that my preferences and needs were met. They worked diligently to secure a fantastic monthly payment on my brand-new 2026 Camry SE. I am immensely grateful for their commitment and customer service, which made my experience enjoyable.\n\nAlso, General Manager Hiro Sayama took the time to stop by and personally congratulate me on my new car, which added a thoughtful, personal touch to my visit. I wholeheartedly recommend Toyota of Whittier for anyone considering a purchase or lease. I look forward to returning in three years for my next lease or possibly buying out my car!\n\nThank you Toyota of Whittier for being trustworthy and committed to your customers!"
+    }
+  ]
+}
