@@ -1,5 +1,7 @@
 # VINdicated 评论分类器留出测试报告
 
+[English version](REPORT.en.md)
+
 测试日期：2026-12-12 · 被测：prompt `1.5.0`（[scripts/prompt.ts](../scripts/prompt.ts)）+ `gpt-5.4-mini`
 
 ## 摘要
