@@ -1,0 +1,373 @@
+{
+  "classifierVersion": "1.5.0-gpt-5.4-mini",
+  "runAt": "2026-12-13T05:26:09.798Z",
+  "predictions": {
+    "T10": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T09": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T04": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T06": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T08": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T01": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T05": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T03": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T13": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T16": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T11": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T12": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T07": {
+      "categories": [
+        7
+      ],
+      "excerpts": [
+        {
+          "categoryId": 7,
+          "excerpts": [
+            "it would be nice IF you had salesmen available to greet them.",
+            "my son not able to find a sales associate",
+            "He called your phone number and only was able to have AI available",
+            "This place was like a Ghost Town."
+          ]
+        }
+      ]
+    },
+    "T17": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T18": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T15": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T22": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T19": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T23": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T24": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T26": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T27": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T30": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T29": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T21": {
+      "categories": [
+        7
+      ],
+      "excerpts": [
+        {
+          "categoryId": 7,
+          "excerpts": [
+            "I waited an hour",
+            "passed by 20 Mechanics before getting any help",
+            "the area was not busy at all"
+          ]
+        }
+      ]
+    },
+    "T31": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T32": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T14": {
+      "categories": [
+        2
+      ],
+      "excerpts": [
+        {
+          "categoryId": 2,
+          "excerpts": [
+            "He also told me the vehicle should last a good amount of time and that I could even drive it to Vegas despite the high mileage.",
+            "By December 24th — not even three months later — the car completely broke down. The transmission failed.",
+            "I feel misled about the condition and reliability of the vehicle"
+          ]
+        }
+      ]
+    },
+    "T34": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T35": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T33": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T36": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T37": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T20": {
+      "categories": [
+        7
+      ],
+      "excerpts": [
+        {
+          "categoryId": 7,
+          "excerpts": [
+            "I tried to schedule appointment online and it didn’t work.",
+            "I then messaged AND called after hours requested an appointment multiple times left messages and never received any follow up I had to follow up myself."
+          ]
+        }
+      ]
+    },
+    "T40": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T38": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T41": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T39": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T02": {
+      "categories": [
+        7
+      ],
+      "excerpts": [
+        {
+          "categoryId": 7,
+          "excerpts": [
+            "Customer service, after service support and vehicle quality are horrible.",
+            "Good luck trying to get a hold of someone.",
+            "They are more interested in selling a used Tesla and hope to never hear from you again."
+          ]
+        }
+      ]
+    },
+    "T42": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T43": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T46": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T49": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T50": {
+      "categories": [],
+      "excerpts": []
+    },
+    "T45": {
+      "categories": [
+        1
+      ],
+      "excerpts": [
+        {
+          "categoryId": 1,
+          "excerpts": [
+            "they add on a $2,000 anti-theft fee",
+            "the online price is not the real price",
+            "It is apparently not removable"
+          ]
+        }
+      ]
+    },
+    "T25": {
+      "categories": [
+        3,
+        5,
+        7
+      ],
+      "excerpts": [
+        {
+          "categoryId": 3,
+          "excerpts": [
+            "still waiting to speak to someone regarding my registration and license plate"
+          ]
+        },
+        {
+          "categoryId": 5,
+          "excerpts": [
+            "No one EVER answers the phone, they hide behind AI, make appointments to call you and NEVER do.",
+            "still waiting to speak to someone regarding my registration and license plate"
+          ]
+        },
+        {
+          "categoryId": 7,
+          "excerpts": [
+            "was treated quite rudely by Debra"
+          ]
+        }
+      ]
+    },
+    "T48": {
+      "categories": [
+        4,
+        7
+      ],
+      "excerpts": [
+        {
+          "categoryId": 4,
+          "excerpts": [
+            "claiming it would “get our foot in the door for the future.”"
+          ]
+        },
+        {
+          "categoryId": 7,
+          "excerpts": [
+            "Both sales and finance staff became rude, condescending, and dismissive.",
+            "We were spoken to as if we didn’t belong there",
+            "There was no effort to listen, no flexibility, and no respect."
+          ]
+        }
+      ]
+    },
+    "T47": {
+      "categories": [
+        2
+      ],
+      "excerpts": [
+        {
+          "categoryId": 2,
+          "excerpts": [
+            "50 miles into home, check engine light on, once truck was fully heated - transmission was fried, turbo clogged, I could go on….",
+            "Didn’t even make it home before the truck went into limp mode and service lights came on. Less\nThan 78 miles!",
+            "I was assured over and over that this was a top performing truck."
+          ]
+        }
+      ]
+    },
+    "T44": {
+      "categories": [
+        2,
+        5,
+        7
+      ],
+      "excerpts": [
+        {
+          "categoryId": 2,
+          "excerpts": [
+            "I checked the photos I took before purchasing the car and confirmed the mirror was already damaged.",
+            "To make things worse, they damaged my aftermarket front lip during the repair."
+          ]
+        },
+        {
+          "categoryId": 5,
+          "excerpts": [
+            "They had originally told me the mirror replacement would be done the same day, but after waiting around 45 minutes, I was informed it wouldn’t be ready that day after all—I had to come back the next day to pick it up.",
+            "What should have been a simple 2-hour mirror fix turned into a 4-day ordeal."
+          ]
+        },
+        {
+          "categoryId": 7,
+          "excerpts": [
+            "Let’s start with the sales reps—unprofessional, unfriendly, and difficult to work with.",
+            "Communication was poor at every step.",
+            "No one knew what was going on.",
+            "the entire process was painfully slow and completely inefficient.",
+            "I was told a manager would call to coordinate drop-off logistics—unsurprisingly, no one ever did."
+          ]
+        }
+      ]
+    },
+    "T28": {
+      "categories": [
+        2,
+        5
+      ],
+      "excerpts": [
+        {
+          "categoryId": 2,
+          "excerpts": [
+            "Salvage cars repaired with cheap auto parts.",
+            "My coolant reservoir had a major hole in it and Oscar never repaired it.",
+            "Battery was a $25 used battery and I replaced it with a $250 battery.",
+            "beware of the mile gauging fraud as well."
+          ]
+        },
+        {
+          "categoryId": 5,
+          "excerpts": [
+            "Oscar never repaired it."
+          ]
+        }
+      ]
+    }
+  }
+}
